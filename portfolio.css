@@ -1,0 +1,534 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+/* General Styling */
+body {
+    font-family: Arial, sans-serif; /* You might want to use a more modern font */
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8; /* Light background similar to the image */
+    color: #333;
+    line-height: 1.6;
+    
+}
+
+/* Header/Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+     position:sticky;
+    top:0px;
+     /* background-color:grey; */
+}
+
+.navbar .logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #333;
+}
+
+.navbar nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.navbar nav ul li {
+    margin-right: 30px;
+}
+
+.navbar nav ul li a {
+    text-decoration: none;
+    color: #555;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+.navbar nav ul li a:hover {
+    color: #007bff; /* Example hover color, adjust as needed */
+}
+
+.navbar .download-cv-btn {
+    background-color: #007bff; /* Example button color */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.navbar .download-cv-btn:hover {
+    background-color: #0056b3; /* Darker shade on hover */
+}
+
+/* Hero Section */
+.hero-section {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 80px 50px;
+    min-height: calc(100vh - 120px); /* Adjust based on header height */
+    flex-wrap: wrap; /* Allow wrapping on smaller screens */
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 50%;
+    min-width: 300px;
+}
+
+.hero-content .greeting {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.hero-content h1 {
+    font-size: 50px;
+    margin: 0;
+    color: #333;
+}
+
+.hero-content .designer-text {
+    color: #007bff; /* Highlight color for "Designer" */
+    font-size: 60px; /* Slightly larger for emphasis */
+    margin-top: -10px; /* Pull it up a bit */
+}
+
+.hero-content .description {
+    font-size: 18px;
+    color: #555;
+    margin-top: 20px;
+    max-width: 450px;
+}
+
+.hero-content .buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.hero-content .hire-me-btn {
+    background-color: #007bff;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background-color 0.3s ease;
+}
+
+.hero-content .hire-me-btn:hover {
+    background-color: #0056b3;
+}
+
+.hero-content .download-cv-btn-secondary {
+    background-color: transparent;
+    color: #007bff;
+    padding: 10px 20px;
+    border: 1px solid #007bff;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+}
+
+.hero-content .download-cv-btn-secondary:hover {
+    background-color: #007bff;
+    color: white;
+}
+
+.hero-content .social-icons {
+    margin-top: 40px;
+    display: flex;
+    gap: 25px;
+}
+
+.hero-content .social-icons a {
+    color: #555;
+    font-size: 24px;
+    transition: color 0.3s ease;
+}
+
+.hero-content .social-icons a:hover {
+    color: #007bff;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 50%;
+    min-width: 300px;
+}
+
+.hero-image img {
+    border-radius: 50%; /* Makes the image circular */
+    width: 400px; /* Adjust size as needed */
+    height: 400px;
+    object-fit: cover; /* Ensures the image covers the circular area */
+    border: 5px solid #007bff; /* Optional: border around the image */
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+/* Scroll Down Indicator */
+.scroll-down {
+    text-align: center;
+    padding: 20px;
+    color: #666;
+    font-size: 16px;
+    margin-top: 50px; /* Adjust as needed */
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+    .hero-section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content, .hero-image {
+        max-width: 90%;
+        margin-bottom: 40px;
+    }
+
+    .hero-content .buttons {
+        justify-content: center;
+    }
+
+    .hero-content .social-icons {
+        justify-content: center;
+    }
+
+    .navbar {
+        flex-direction: column;
+        padding: 15px 20px;
+    }
+
+    .navbar nav ul {
+        margin-top: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navbar nav ul li {
+        margin: 0 15px 10px;
+    }
+
+    .navbar .download-cv-btn {
+        margin-top: 15px;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar .logo {
+        font-size: 24px;
+    }
+
+    .navbar nav ul li a {
+        font-size: 16px;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .hero-content .designer-text {
+        font-size: 50px;
+    }
+
+    .hero-image img {
+        width: 300px;
+        height: 300px;
+    }
+}
+
+
+/* 2nd slide */
+#about {
+  /* width: 100%;
+  height: 750px; */
+  padding: 2rem;
+  text-align: center;
+ 
+}
+
+.intro-box {
+  background-color: #fff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  margin-bottom: 2rem;
+  max-width: 700px;
+  
+  
+  
+}
+
+.intro-box h3 {
+  margin-top: 0;
+  
+}
+
+.download-btn {
+  display: inline-block;
+  margin-top: 1rem;
+  background-color: #5e2bff;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  text-decoration: none;
+
+  
+}
+#about{
+   /* position: relative; */
+}
+
+.skills {
+ position: absolute;
+ left: 900px;
+ top: 800px;
+}
+
+.skills div h4 {
+  margin-bottom: 0.5rem;
+  
+}
+
+.tag {
+  display: inline-block;
+  background-color:  #5e2bff;
+  color: white;
+  padding: 0.3rem 0.8rem;
+  margin: 0.2rem;
+  border-radius: 10px;
+  font-size: 0.9rem;
+ 
+}
+
+
+/* 3rd slide */
+.projects-section {
+  padding: 3rem 2rem;
+  background-color: #f9f9f9;
+  text-align: center;
+   width: 100%;
+  height: 650px;
+
+}
+
+.section-title {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.project-cards {
+  display: flex;
+  justify-content: space-around;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+
+.project-card {
+  background-color: white;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 2rem 1.5rem;
+  width: 250px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+  
+  background-color: #00b7e2;
+}
+
+.project-card .icon  {
+  font-size: 2.5rem;
+  color: #0099ff;
+  margin-bottom: 1rem;
+}
+
+.project-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.project-card p {
+  font-size: 0.95rem;
+  color: #666;
+}
+
+
+/* 4th slide */
+.contact-section {
+  text-align: center;
+  padding: 2rem;
+  font-family: Arial, sans-serif;
+  width: 100%;
+  height: 650px;
+}
+
+.contact-section h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.contact-section p {
+  color: #555;
+  margin-bottom: 2rem;
+}
+
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+
+.contact-info {
+  background-color: #00b7e2;
+  color: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  min-width: 250px;
+  flex: 1;
+  max-width: 300px;
+  text-align: left;
+}
+.contact-info:hover{
+    background-color: white;
+}
+.contact-info h3 {
+  font-size: 30px;
+  margin-bottom: 3rem;
+}
+
+.contact-info p {
+  margin: 0.5rem 0;
+}
+
+.contact-form {
+  flex: 2;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.form-group {
+  display: flex;
+  gap: 1rem;
+}
+
+.form-group input {
+  flex: 1;
+  padding: 0.75rem;
+  border: 1px solid #999;
+  border-radius: 8px;
+}
+
+textarea {
+  height: 150px;
+  padding: 0.75rem;
+  border: 1px solid #999;
+  border-radius: 8px;
+  resize: vertical;
+}
+
+button {
+  background-color: #00b7e2;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  align-self: flex-start;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #009dc4;
+}
+
+/* 5th slide */
+.footer {
+  text-align: center;
+  padding: 2rem;
+  background-color: #f8f8f8;
+  color: #333;
+  font-family: Arial, sans-serif;
+}
+
+.footer h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #111;
+}
+
+.footer-nav {
+  margin-bottom: 1rem;
+}
+
+.footer-nav a {
+  margin: 0 1rem;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.footer-nav a:hover {
+  color: #0077cc;
+}
+
+.social-icons {
+  margin-bottom: 1rem;
+}
+
+.social-icons a {
+  margin: 0 0.5rem;
+  font-size: 1.2rem;
+  color: #333;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #0077cc;
+}
+
+.footer a {
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+.footer .copyright {
+  font-size: 0.9rem;
+  color: #666;
+}
